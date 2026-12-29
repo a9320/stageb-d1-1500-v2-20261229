@@ -1,0 +1,18 @@
+{
+ "reassessment": "D1-1500 评估器缺陷修复与历史证据重评 v1",
+ "run_id": "stageb-d1-20261229-1500",
+ "task_name": "BenchPilot-D1-Guard-stageb-d1-20261229-1500",
+ "created_at": "2026-12-29T14:36:35+0800",
+ "creator": "Lenovo",
+ "manifest_v2_file": "MANIFEST.v2.sha256",
+ "manifest_v2_sha256": "7e508671eff2f34662ffca8d28d31bbac5ccdbef652ea5d462c334ef53a938af",
+ "manifest_v2_files": 7,
+ "final_result_v2_sha256": "daf7fca9a0f2362d62dbef174c13feee2e36d31f12a037bf574416586262a9fd",
+ "final_result_v2_sidecar": "daf7fca9a0f2362d62dbef174c13feee2e36d31f12a037bf574416586262a9fd  final_result.v2.json",
+ "final_result_v1_sha256": "f65ac8924b561c25dce9337f52bfc09c084c315c5ed9f354ee849da53e97a11e",
+ "original_evidence_zip_sha256": "7b208c78f3effdca4f559a992f315cfa3071aa78743044d51645e5a0aa2ed67f",
+ "original_evidence_zip_bytes": 386890,
+ "original_v1_evidence_unmodified": true,
+ "no_rerun": true,
+ "note": "delivery_record.v2.json 不进入 MANIFEST.v2.sha256；原始 v1 证据与 ZIP 未修改；v2 结果待独立审查（GPT）"
+}

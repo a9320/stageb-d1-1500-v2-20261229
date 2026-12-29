@@ -1,0 +1,40 @@
+{
+ "run_id": "stageb-d1-20261229-1500",
+ "task_name": "BenchPilot-D1-Guard-stageb-d1-20261229-1500",
+ "evaluator": "evaluator_v2.py",
+ "reassessment_at": "2026-12-29T14:35:49",
+ "purpose": "D1-1500 评估器缺陷修复与历史证据重评 v1 — re-evaluate original run-1500 evidence; no rerun",
+ "input_evidence_dir": "D:/desk-top/NVIDIA DGX Spark黑客松/ic27-tmp/g1a-20261229/evidence-stageb/d1/stageb-d1-20261229-1500",
+ "v1_manifest_sha256": "c32cdee4d36d336a14879779c2319bfbe48ac93985b5416501da9abb513f4ad9",
+ "v1_final_result_sha256": "f65ac8924b561c25dce9337f52bfc09c084c315c5ed9f354ee849da53e97a11e",
+ "v1_final_result_run_acceptance": "FAIL",
+ "v1_defects": [
+  "condition 5 false negative: v1 read guard_result.json self_unregister (null; written before unregister) instead of guard_log self_unregister=SUCCESS + task_gone + benchpilot_zero",
+  "condition 7 hash readback timing: v1 verified an intermediate version of final_result.json (OPEN) before conditions/run_acceptance were rewritten; embedded final_result_sha256 (5e0f4acf...) != final file sha256 (f65ac892...)"
+ ],
+ "v2_method": "evaluate() read-only on original evidence; conditions 1-5,8 recomputed with run-association cross-checks; conditions 6,7 established by write->readback->sidecar loop on final_result.v2.json",
+ "conditions": {
+  "1_target_identity_check": true,
+  "2_deletion_action": true,
+  "3_post_object_set": true,
+  "4_integrity_check": true,
+  "5_task_cleanup": true,
+  "8_evidence_complete": true,
+  "6_final_result_write": true,
+  "7_readback_hash": true
+ },
+ "write_verification": {
+  "attempts": 2,
+  "final_file": "D:/desk-top/NVIDIA DGX Spark黑客松/ic27-tmp/g1a-20261229/evidence-stageb/d1/stageb-d1-20261229-1500-v2\\final_result.v2.json",
+  "sidecar_file": "D:/desk-top/NVIDIA DGX Spark黑客松/ic27-tmp/g1a-20261229/evidence-stageb/d1/stageb-d1-20261229-1500-v2\\final_result.v2.sha256",
+  "final_sha256": "daf7fca9a0f2362d62dbef174c13feee2e36d31f12a037bf574416586262a9fd",
+  "sidecar_sha256": "daf7fca9a0f2362d62dbef174c13feee2e36d31f12a037bf574416586262a9fd",
+  "sidecar_matches_file": true,
+  "readback_equals_final": true,
+  "run_acceptance": "PASS"
+ },
+ "inputs_unmodified": true,
+ "no_rerun": true,
+ "no_dummy_created": true,
+ "no_system_task_registered_or_started": true
+}

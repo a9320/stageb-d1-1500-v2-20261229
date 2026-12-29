@@ -1,0 +1,110 @@
+{
+ "run_id": "stageb-d1-20261229-1500",
+ "task_name": "BenchPilot-D1-Guard-stageb-d1-20261229-1500",
+ "evaluator": "evaluator_v2.py",
+ "assessment_type": "reassessment_of_original_run_evidence (no rerun; original v1 evidence unmodified)",
+ "evaluated_at": "2026-12-29T14:35:49",
+ "based_on": {
+  "evidence_dir": "D:/desk-top/NVIDIA DGX Spark黑客松/ic27-tmp/g1a-20261229/evidence-stageb/d1/stageb-d1-20261229-1500",
+  "v1_manifest_sha256": "c32cdee4d36d336a14879779c2319bfbe48ac93985b5416501da9abb513f4ad9",
+  "v1_final_result_sha256": "f65ac8924b561c25dce9337f52bfc09c084c315c5ed9f354ee849da53e97a11e"
+ },
+ "v1_reference": {
+  "run_acceptance": "FAIL",
+  "note": "original v1 FAIL is permanently preserved (final_result.v1.json); not overwritten"
+ },
+ "conditions": {
+  "1_target_identity_check": true,
+  "2_deletion_action": true,
+  "3_post_object_set": true,
+  "4_integrity_check": true,
+  "5_task_cleanup": true,
+  "8_evidence_complete": true,
+  "6_final_result_write": true,
+  "7_readback_hash": true
+ },
+ "condition_details": {
+  "1": {
+   "guard_system": true,
+   "guard_result_pass": true,
+   "guard_identity_steps_ok": true,
+   "expected_anchor_ok": true,
+   "guard_name_matches_expected": true
+  },
+  "2": {
+   "delete_step_ok": true,
+   "delete_name_matches_expected": true,
+   "group_zero": true
+  },
+  "3": {
+   "post_delete_checks_step_ok": true,
+   "same_name_count": 0,
+   "same_display_count": 0,
+   "same_instanceid_count": 0
+  },
+  "4": {
+   "canonical_ok": true,
+   "profiles_equal": true,
+   "canonical": {
+    "count": 677,
+    "canonical_status": "OK",
+    "base_hash": "557d1dbc0de3d716c241041373defb3a40c89a19ed8253ada2cd1a5312b79ce9",
+    "filter_hash": "e8943f6ebe204aa756f48a545cd26d1766abe4ce3b686a9ea455a823197edccc",
+    "full_hash": "daf3b4ac178c8cb11012aa96798ae9f82fcaa87a3fec63c7cb9f5e373ce6ab89"
+   }
+  },
+  "5": {
+   "guard_log_pid": "12432",
+   "guard_result_pid": 12432,
+   "pid_match": true,
+   "identity_match": true,
+   "log_order_ok": true,
+   "log_indices": {
+    "guard_start": 0,
+    "guard_result_written": 7,
+    "self_unregister_success": 8,
+    "guard_end": 9
+   },
+   "guard_end_line": "guard_end result=PASS self_unregister=SUCCESS",
+   "timing_ok": true,
+   "t_result_written": "2026-12-29T14:21:15.114+08:00",
+   "t_self_unregister": "2026-12-29T14:21:17.051+08:00",
+   "t_guard_end": "2026-12-29T14:21:17.055+08:00",
+   "t_postcheck": "2026-12-29T14:21:32",
+   "task_gone": true,
+   "benchpilot_zero": true,
+   "v1_note": "v1 read guard_result.self_unregister (null: guard_result.json is written before unregister); v2 uses guard_log + probes + run association"
+  },
+  "8": {
+   "manifest_all_ok": true,
+   "required_files_present": true,
+   "v1_original_fail_preserved": true
+  }
+ },
+ "run_consistency": {
+  "precheck_run_id": "stageb-d1-20261229-1500",
+  "phase1_run_id": "stageb-d1-20261229-1500",
+  "task_run_id": "stageb-d1-20261229-1500",
+  "guard_run_id": "stageb-d1-20261229-1500",
+  "v1_final_run_id": "stageb-d1-20261229-1500",
+  "task_name_phase1": "BenchPilot-D1-Guard-stageb-d1-20261229-1500",
+  "task_name_task": "BenchPilot-D1-Guard-stageb-d1-20261229-1500",
+  "task_name_guard": "BenchPilot-D1-Guard-stageb-d1-20261229-1500",
+  "task_name_v1": "BenchPilot-D1-Guard-stageb-d1-20261229-1500",
+  "run_ids_match": true,
+  "task_names_match": true
+ },
+ "manifest_verification": {
+  "manifest_exists": true,
+  "companion_exists": true,
+  "manifest_sha256": "c32cdee4d36d336a14879779c2319bfbe48ac93985b5416501da9abb513f4ad9",
+  "companion_sha256": "c32cdee4d36d336a14879779c2319bfbe48ac93985b5416501da9abb513f4ad9",
+  "companion_matches_manifest": true,
+  "rows": 23,
+  "missing": [],
+  "mismatch": [],
+  "all_ok": true
+ },
+ "run_acceptance": "PASS",
+ "status_note": "v2 reassessment result; final D1 run acceptance is PENDING independent review (GPT)"
+}
